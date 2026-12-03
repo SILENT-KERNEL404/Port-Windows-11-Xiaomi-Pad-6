@@ -26,7 +26,7 @@ This project is in the development stage. Drivers here are ported from Snapdrago
 
 ## Miscellaneous
 
-- Project Status *(coming soon)*
+- [Project Status](guide/English/status.md)
 - Troubleshooting *(coming soon)*
 - Updating Drivers *(coming soon)*
 - Reinstallation *(coming soon)*
