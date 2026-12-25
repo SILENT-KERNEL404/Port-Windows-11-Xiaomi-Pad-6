@@ -38,6 +38,7 @@ This project is in the active bring-up stage. Drivers here combine the **`WOA-Pr
 
 ## Related Repositories
 
+- **WOA Flasher Suite (PC / Recovery ZIP / Android APK / WebUSB):** [`SILENT-KERNEL404/pipa-woa-flasher`](https://github.com/SILENT-KERNEL404/pipa-woa-flasher) ([Latest Release](https://github.com/SILENT-KERNEL404/pipa-woa-flasher/releases/latest))
 - **Full Driver Pack (`XiaomiPad6-Drivers-*-Desktop.7z`) & CI:** [`SILENT-KERNEL404/windows_oem_xiaomi_pipa`](https://github.com/SILENT-KERNEL404/windows_oem_xiaomi_pipa) ([Latest Release](https://github.com/SILENT-KERNEL404/windows_oem_xiaomi_pipa/releases/latest))
 - **UEFI Source (`pipaPkg`):** [`SILENT-KERNEL404/Mu-Silicium`](https://github.com/SILENT-KERNEL404/Mu-Silicium)
 - **Upstream Custom Pipa Drivers & Bring-up Research:** [`nishant713/woa-pipa-v2`](https://github.com/nishant713/woa-pipa-v2)
